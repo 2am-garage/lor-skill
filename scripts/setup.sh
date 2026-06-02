@@ -1,17 +1,17 @@
 #!/bin/bash
-# LoR (Loop of Resilience) Setup Script
+# LoR (Loop of Resilience) — Claude Code skill installer
+set -euo pipefail
 
-# 切換到腳本所在的目錄的父目錄
 cd "$(dirname "$0")/.."
 
-TARGET_DIR="$HOME/.openclaw/skills/lor"
+TARGET_DIR="$HOME/.claude/skills/lor"
 
-echo "🔧 Installing LoR System to $TARGET_DIR..."
+echo "Installing LoR skill to $TARGET_DIR ..."
 
 mkdir -p "$TARGET_DIR"
-
-# 只複製必要的生產環境檔案
 cp -r engine/ SKILL.md package.json "$TARGET_DIR/"
 
-echo "✅ LoR installed successfully."
-echo "[REGISTER_LOR_SKILL]"
+echo "LoR installed successfully at $TARGET_DIR"
+echo ""
+echo "Tip: for a project-scoped install instead, copy or symlink this folder to"
+echo "     ./.claude/skills/lor inside the target repository."

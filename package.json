@@ -1,13 +1,23 @@
 {
   "name": "lor-skill",
-  "version": "1.0.1",
-  "description": "Loop of Resilience - A modular Chain of Thought (CoT) engineering verification system for OpenClaw.",
+  "version": "1.1.0",
+  "description": "Loop of Resilience — a 5-step Chain of Thought verification skill for Claude Code agents.",
   "main": "engine/index.js",
   "scripts": {
     "test": "node tests/test_lor.js",
     "lint": "eslint engine/ tests/"
   },
-  "keywords": ["openclaw", "lor", "verification", "engineering", "chain of thought", "cot", "agent"],
+  "keywords": [
+    "claude code",
+    "claude-code",
+    "skill",
+    "lor",
+    "verification",
+    "engineering",
+    "chain of thought",
+    "cot",
+    "agent"
+  ],
   "author": "Uwe7",
   "license": "MIT",
   "engines": {
